@@ -1,0 +1,113 @@
+:root {
+  --blue: #2d70fa;
+  --radius: 12px;
+  --shadow: 0 20px 60px rgba(45, 112, 250, 0.08);
+  --text: #1f2d3a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f0f4fa;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Navbar */
+nav {
+  background: #fff;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 12px 40px -10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--blue);
+}
+
+.links {
+  display: flex;
+  gap: 12px;
+}
+
+.links > a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #f5f8fc;
+  border: 1px solid #d7dce7;
+  transition: 0.2s;
+}
+
+.links > a:hover {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+
+/* Logout Message Section */
+.logout-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  padding: 20px;
+}
+
+.message-box {
+  background: white;
+  padding: 40px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.message-box h1 {
+  font-size: 2rem;
+  color: var(--blue);
+  margin-bottom: 12px;
+}
+
+.message-box p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: var(--blue);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: bold;
+  border: none;
+  transition: background 0.3s;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #1a54c4;
+}
+

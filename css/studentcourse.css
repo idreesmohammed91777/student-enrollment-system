@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+:root {
+  --blue: #2d70fa;
+  --radius: 12px;
+  --shadow: 0 20px 60px rgba(45, 112, 250, 0.08);
+  --card-bg: #fff;
+  --text: #1f2d3a;
+  --muted: #6f7e9a;
+  --radius-sm: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f0f4fa;
+  color: var(--text);
+}
+
+nav {
+  background: #fff;
+  padding: 0.75rem 1rem;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 12px 40px -10px rgba(0, 0, 0, 0.05);
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--blue);
+}
+
+.links a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #f5f8fc;
+  border: 1px solid #d7dce7;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.links a:hover {
+  background: var(--blue);
+  color: #fff;
+}
+
+.hero {
+  background: linear-gradient(to right, #2d70fa, #6da7ff);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.courses-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.course-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+.course-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.course-cost {
+  color: var(--blue);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.course-duration {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.enroll-btn {
+  background: var(--blue);
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.enroll-btn:hover {
+  background: #1a4cd6;
+}

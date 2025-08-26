@@ -1,0 +1,133 @@
+/* styles.css */
+
+/* Base reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  background: #ffffff; /* overall page white */
+  color: #1f2d3a;
+  line-height: 1.4;
+  padding: 1rem;
+}
+
+/* Form container gets the tinted background matching inputs */
+#registerForm {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #f5f9fe; /* same as input area */
+  padding: 2rem 1.75rem;
+  border-radius: 10px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.04);
+  position: relative;
+  font-size: 14px;
+}
+
+/* Headline if present */
+#registerForm h1 {
+  margin-bottom: 1rem;
+  font-size: 1.75rem;
+  color: #2d70fa;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Label styling */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #2d3e5c;
+}
+
+/* Inputs (and textarea) */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+textarea {
+  width: 40%;
+  padding: 10px 14px;
+  margin-top: 4px;
+  border: 1px solid #cfdff7;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s, background .2s;
+  background: #f5f9fe; /* same tinted background so they blend */
+  box-shadow: inset 0 3px 8px rgba(45,112,250,0.08);
+  resize: vertical;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+/* On focus, lighten slightly to distinguish */
+input:focus,
+textarea:focus {
+  border-color: #2d70fa;
+  box-shadow: 0 0 0 3px rgba(45,112,250,0.25);
+  background: #ffffff;
+}
+
+/* Readonly styling */
+input[readonly] {
+  background: #e8f1fc;
+  cursor: not-allowed;
+  color: #555;
+}
+
+/* First & last name side-by-side on wide */
+@media (min-width: 700px) {
+  #fname,
+  #lname {
+    display: inline-block;
+    width: 40%;
+    vertical-align: top;
+  }
+
+  #fname {
+    margin-right: 0%;
+  }
+
+  label[for="fname"],
+  label[for="lname"] {
+    width: 100%;
+  }
+}
+
+/* Stack on small */
+@media (max-width: 699px) {
+  #fname,
+  #lname {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+/* Button */
+#updateBtn {
+  background: #2d70fa;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .2s, transform .1s;
+  margin-top: 0.5rem;
+}
+
+#updateBtn:hover {
+  background: #2462d9;
+}
+
+#updateBtn:active {
+  transform: translateY(1px);
+}

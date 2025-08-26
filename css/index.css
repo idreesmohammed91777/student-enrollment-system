@@ -1,0 +1,255 @@
+:root {
+  --blue:#2d70fa;
+  --radius:12px;
+  --shadow:0 20px 60px rgba(45,112,250,0.08);
+  --card-bg:#fff;
+  --text:#1f2d3a;
+  --muted:#6f7e9a;
+  --radius-sm:8px;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  background: #f0f4fa;
+  color: var(--text);
+  line-height:1.4;
+}
+
+a {
+  text-decoration:none;
+  color: inherit;
+}
+
+nav {
+  background:#fff;
+  padding:0.75rem 1rem;
+  position:sticky;
+  top:0;
+  box-shadow:0 12px 40px -10px rgba(0,0,0,0.05);
+  z-index:10;
+}
+
+.nav-inner {
+  max-width:1120px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.logo {
+  font-weight:700;
+  font-size:1.35rem;
+  color: var(--blue);
+}
+
+/* links container */
+.links {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+/* base pill style for anchors */
+.links > a,
+.dropdown > a {
+  padding:8px 16px;
+  border-radius:999px;
+  font-size:0.85rem;
+  font-weight:600;
+  background:#f5f8fc;
+  border:1px solid #d7dce7;
+  transition: all .2s;
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  line-height:1;
+  position: relative;
+}
+
+/* hover/focus */
+.links > a:hover,
+.dropdown > a:hover,
+.links > a:focus-visible,
+.dropdown > a:focus-visible {
+  background: var(--blue);
+  color:#fff;
+  border-color: var(--blue);
+  outline: none;
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  background: #fff;
+  border-radius: 10px;
+  padding: 4px 0;
+  box-shadow: 0 20px 60px rgba(45,112,250,0.2);
+  min-width: 170px;
+  display: none;
+  z-index: 20;
+}
+
+/* show on hover */
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+/* menu items */
+.dropdown-menu a {
+  display: block;
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  color: #1f2d3a;
+  text-decoration: none;
+  transition: background .15s;
+  white-space: nowrap;
+}
+
+/* item hover/focus */
+.dropdown-menu a:hover,
+.dropdown-menu a:focus-visible {
+  background: rgba(45,112,250,0.05);
+  outline: none;
+}
+.hero {
+  background: linear-gradient(to right, #2d70fa, #6da7ff);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.cta-button {
+  background: white;
+  color: #2d70fa;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: bold;
+  display: inline-block;
+  transition: background 0.3s;
+}
+
+.cta-button:hover {
+  background: #e0e8ff;
+}
+
+/* Features Section */
+.features {
+  background: #f9fbfe;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.feature-item {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+/* Footer */
+footer {
+  background: #fff;
+  padding: 30px 20px;
+  margin-top: 60px;
+  border-top: 1px solid #e4eaf2;
+  color: var(--muted);
+  text-align: center;
+}
+
+.footer-links {
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.footer-note {
+  font-size: 0.85rem;
+}
+/* Dashboard Welcome Section */
+.hero {
+  background: linear-gradient(to right, #2d70fa, #6da7ff);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+/* Logout Page Styling */
+.logout-message {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f9fbfe;
+}
+
+.logout-message h1 {
+  font-size: 2rem;
+  color: #2d70fa;
+  margin-bottom: 12px;
+}
+
+.logout-message p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #1f2d3a;
+}

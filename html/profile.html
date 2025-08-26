@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="../css/profile.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-inner">
+      <div class="logo">MyProfile</div>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="Mycourse.html">Mycourse</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="logout.html">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Profile Section -->
+  <section class="profile-container">
+    <div class="profile-card">
+      
+      <!-- Photo Box -->
+      <div class="photo-box">
+        <img id="profile-photo"  alt="Profile Photo">
+        <input type="file" id="photo-input" style="display:none">
+        <div class="photo-actions">
+          <button id="upload-btn">Upload</button>
+          <button id="edit-btn">Edit</button>
+        </div>
+      </div>
+
+      <!-- Student Details -->
+      <div class="details-box">
+        <p><strong>First Name:</strong> <span id="first-name"></span></p>
+        <p><strong>Last Name:</strong> <span id="last-name"></span></p>
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Password:</strong> <span id="password"></span></p>
+        <p><strong>Address:</strong> <span id="address"></span></p>
+        <p><strong>Mobile:</strong> <span id="mobile"></span></p>
+      </div>
+
+      <!-- Actions -->
+      <div class="action-buttons">
+     <a href="../html/studentupdate.html">   <button id="update-btn">Update</button></a>
+        <!-- <button id="edit-btn">Edit</button> -->
+        <button id="delete-btn" class="danger">Delete</button>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="../js/profile.js"></script>
+</body>
+</html>
